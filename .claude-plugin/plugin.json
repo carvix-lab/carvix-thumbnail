@@ -1,0 +1,11 @@
+{
+  "name": "carvix-thumbnail",
+  "displayName": "CARVIX Thumbnail",
+  "version": "1.0.0",
+  "description": "Studia le miniature di un canale YouTube con vidIQ o NexLev (CTR, impressioni, outlier, test A/B dei concorrenti) e scrive i prompt per rifarle.",
+  "author": {
+    "name": "CARVIX Space Lab"
+  },
+  "repository": "https://github.com/carvix-lab/carvix-thumbnail",
+  "keywords": ["carvix", "youtube", "miniature", "thumbnail", "ctr", "vidiq", "nexlev"]
+}

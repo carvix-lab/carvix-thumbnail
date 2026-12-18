@@ -1,0 +1,14 @@
+{
+  "name": "carvix-thumbnail",
+  "description": "Skill in italiano per studiare le miniature di YouTube con vidIQ o NexLev.",
+  "owner": {
+    "name": "CARVIX Space Lab"
+  },
+  "plugins": [
+    {
+      "name": "carvix-thumbnail",
+      "source": "./",
+      "description": "Studia le miniature di un canale YouTube con vidIQ o NexLev (CTR, impressioni, outlier, test A/B dei concorrenti) e scrive i prompt per rifarle."
+    }
+  ]
+}
