@@ -1,3 +1,5 @@
+<p align="center"><img src=".claude-plugin/icon.png" width="140" alt="Logo CARVIX"></p>
+
 # CARVIX Thumbnail
 
 Una skill per [Claude Code](https://code.claude.com) che studia le miniature di un canale YouTube con i dati veri e decide quali fare o rifare. È scritta in italiano.
